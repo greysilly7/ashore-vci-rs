@@ -292,7 +292,7 @@ dependencies = [
 
 [[package]]
 name = "topscan-cli"
-version = "0.1.0"
+version = "0.1.0-alpha.1"
 dependencies = [
  "topscan-diagnostics",
  "topscan-j2534",
@@ -302,7 +302,7 @@ dependencies = [
 
 [[package]]
 name = "topscan-diagnostics"
-version = "0.1.0"
+version = "0.1.0-alpha.1"
 dependencies = [
  "topscan-j2534",
  "topscan-protocol",
@@ -311,7 +311,7 @@ dependencies = [
 
 [[package]]
 name = "topscan-ffi"
-version = "0.1.0"
+version = "0.1.0-alpha.1"
 dependencies = [
  "topscan-j2534",
  "topscan-protocol",
@@ -320,7 +320,7 @@ dependencies = [
 
 [[package]]
 name = "topscan-j2534"
-version = "0.1.0"
+version = "0.1.0-alpha.1"
 dependencies = [
  "topscan-diagnostics",
  "topscan-protocol",
@@ -329,11 +329,11 @@ dependencies = [
 
 [[package]]
 name = "topscan-protocol"
-version = "0.1.0"
+version = "0.1.0-alpha.1"
 
 [[package]]
 name = "topscan-transport"
-version = "0.1.0"
+version = "0.1.0-alpha.1"
 dependencies = [
  "objc2",
  "objc2-foundation",
