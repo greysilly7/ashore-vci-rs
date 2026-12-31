@@ -10,6 +10,7 @@ Independent, open-source Rust implementation of the TOPDON TopScan VCI communica
 - **Transport (`topscan-transport`):** In-memory simulator, fragmented reader, native macOS IOBluetooth RFCOMM transport (channel 1), and USB serial transport scaffolding.
 - **J2534 layer (`topscan-j2534`):** Ownership-aware J2534-style lifecycle over any `Transport`. **Not** claimed to be a complete J2534 implementation; unsupported operations (e.g., stop-filter, IOCTL, periodic messages) return explicit `NotSupported` errors.
 - **Diagnostics (`topscan-diagnostics`):** Read-only OBD-II Mode 01/Mode 09 requests, PID decoding, VIN shape validation, and ISO-TP single/multi-frame reassembly.
+- **Telemetry:** Decoded diagnostic values can be consumed by applications; `tools/generate_telemetry_report.py` turns sanitized CSV into a self-contained HTML report. The private drive logger is not included.
 - **C FFI (`topscan-ffi`):** C ABI open/close and session entry points backed by the Rust J2534 driver.
 - **CLI (`topscan-cli`):** Capability inspection and simulator lifecycle commands.
 - **Python reference (`topscan/`):** Standalone Python reference implementation and offline vector/protocol test suite (`tools/`).
