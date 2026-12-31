@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 [package]
 name = "topscan-ffi"
-version = "0.1.0"
+version = "0.1.0-alpha.1"
 edition = "2021"
 license = "AGPL-3.0-only"
 description = "C-compatible bindings for the TopScan Rust SDK."
