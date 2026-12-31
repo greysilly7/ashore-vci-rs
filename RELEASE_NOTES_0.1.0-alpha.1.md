@@ -1,14 +1,24 @@
-# TopScan Rust SDK 0.1.0-alpha.1
+# TopScan Rust SDK v0.1.0-alpha.1
 
-This is an unreleased public release candidate. It contains independently
-authored protocol, transport, diagnostics, FFI, CLI, and Python reference code
-under AGPL-3.0-only.
+Initial public release candidate under AGPL-3.0-only.
 
-Bluetooth RFCOMM identification, firmware exchange, and read-only diagnostic
-workflows are physically verified on the documented hardware boundary. USB
-command reception is physically verified by adapter acknowledgement; USB
-response reception remains unresolved. Linux CH343 validation is provided as a
-reversible source-only package and has not been represented as verified here.
+## Included
 
-No firmware, vehicle captures, VINs, proprietary binaries, or decompilation
-artifacts are included.
+- Rust protocol, transport, J2534-style lifecycle, diagnostics, C FFI, and CLI crates.
+- Read-only OBD-II Mode 01/09 and VIN decoding.
+- ISO-TP handling and offline simulator fixtures.
+- Python reference implementation and differential checks.
+- Source-only Linux CH343 validation utilities.
+- Sanitized protocol documentation and regression fixtures.
+
+## Safety boundary
+
+This release excludes ECU programming, coding, DTC clearing, actuator tests,
+security access, firmware updates, and private research assets. USB command
+reception has been physically verified; USB application response reception is
+unresolved. Bluetooth read-only diagnostics are physically verified separately.
+
+## Status
+
+Alpha API. Review `RELEASE_STATUS.md`, `DEPENDENCY_AUDIT.md`, and
+`EXCLUDED_FUNCTIONALITY.md` before integrating.
