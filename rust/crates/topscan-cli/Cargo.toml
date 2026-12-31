@@ -1,0 +1,14 @@
+# SPDX-FileCopyrightText: 2026 TopScan project contributors
+# SPDX-License-Identifier: AGPL-3.0-only
+[package]
+name = "topscan-cli"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+description = "Command-line tools for the TopScan Rust SDK."
+[dependencies]
+topscan-protocol = { path = "../topscan-protocol" }
+topscan-j2534 = { path = "../topscan-j2534" }
+
+topscan-transport = { path = "../topscan-transport" }
+topscan-diagnostics = { path = "../topscan-diagnostics" }

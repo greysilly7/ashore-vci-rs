@@ -1,0 +1,41 @@
+# Captures and local diagnostic logs
+*.pklg
+*.log
+captures/
+research/
+
+# Extracted/proprietary binaries and local build outputs
+*.apk
+*.bin
+native/*.dylib
+native/test_j2534_api
+native/**/lib*.so
+TopScan-v*.apk
+
+# Python and macOS build noise
+__pycache__/
+*.pyc
+.DS_Store
+
+# Private capture-analysis and reverse-engineering artifacts
+discovery/
+tools/rfcomm_*
+tools/classic-inquiry
+tools/serial_monitor.py
+tools/usb_serial_probe.py
+tools/*packetlogger*
+tools/*capture*
+tools/*firmware*
+tools/*jieli*
+tools/ghidra/
+tools/native_*
+tools/emulate_native_*
+tools/recover_*
+
+# Python and macOS build noise
+__pycache__/
+*.pyc
+.DS_Store
+
+# Rust build output
+rust/target/

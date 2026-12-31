@@ -1,0 +1,15 @@
+# SPDX-FileCopyrightText: 2026 TopScan project contributors
+# SPDX-License-Identifier: AGPL-3.0-only
+[package]
+name = "topscan-ffi"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+description = "C-compatible bindings for the TopScan Rust SDK."
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+topscan-j2534 = { path = "../topscan-j2534" }
+topscan-protocol = { path = "../topscan-protocol" }
+topscan-transport = { path = "../topscan-transport" }

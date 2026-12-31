@@ -1,0 +1,16 @@
+name: Bug report
+description: Report a reproducible SDK defect
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Do not include VINs, credentials, packet captures, or firmware.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+    validations:
+      required: true

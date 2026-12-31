@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: 2026 TopScan project contributors
+# SPDX-License-Identifier: AGPL-3.0-only
+[package]
+name = "topscan-protocol"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+description = "TopScan wire framing and protocol codecs."
+[dependencies]

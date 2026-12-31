@@ -1,0 +1,5 @@
+# SPDX-FileCopyrightText: 2026 TopScan project contributors
+# SPDX-License-Identifier: AGPL-3.0-only
+[workspace]
+resolver = "2"
+members = ["crates/topscan-protocol", "crates/topscan-transport", "crates/topscan-j2534", "crates/topscan-diagnostics", "crates/topscan-ffi", "crates/topscan-cli"]

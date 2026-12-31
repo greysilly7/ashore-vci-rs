@@ -1,0 +1,14 @@
+# SPDX-FileCopyrightText: 2026 TopScan project contributors
+# SPDX-License-Identifier: AGPL-3.0-only
+[package]
+name = "topscan-j2534"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+description = "J2534 lifecycle and message APIs for TopScan adapters."
+[dependencies]
+topscan-protocol = { path = "../topscan-protocol" }
+topscan-transport = { path = "../topscan-transport" }
+
+[dev-dependencies]
+topscan-diagnostics = { path = "../topscan-diagnostics" }

@@ -1,0 +1,17 @@
+# SPDX-FileCopyrightText: 2026 TopScan project contributors
+# SPDX-License-Identifier: AGPL-3.0-only
+[package]
+name = "topscan-transport"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+description = "Transport implementations for the TopScan Rust SDK."
+[dependencies]
+topscan-protocol = { path = "../topscan-protocol" }
+serialport = "4"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "0.6"
+objc2-foundation = { version = "0.3", features = ["NSString", "NSRunLoop", "NSDate"] }
+objc2-io-bluetooth = "0.3.2"
+parking_lot = "0.12"
